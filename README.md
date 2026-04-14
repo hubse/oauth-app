@@ -67,7 +67,3 @@ A simple Node.js application demonstrating Instagram OAuth authentication using 
 - Ensure your Instagram app is configured with the correct redirect URI.
 - This is a demo application and should not be used in production without additional security measures.
 - Instagram's API may have rate limits and require app review for certain permissions.
-
-## License
-
-This project is for educational purposes. Please refer to Instagram's Developer Terms of Service.
